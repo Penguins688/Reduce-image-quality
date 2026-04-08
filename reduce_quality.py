@@ -2,7 +2,7 @@ from PIL import Image
 import sys
 
 if (len(sys.argv) < 4): 
-    print("Usage: python reduce_quality.py <input_path> <output_path> <scale>")
+    print("Usage: python3 reduce_quality.py <input_path> <output_path> <scale>")
     sys.exit(1)
 
 def reduce_image_quality(input_path, output_path, scale=1):
